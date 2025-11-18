@@ -1,0 +1,348 @@
+.account-overview {
+  .account-overview__profile-img {
+    width: 80px;
+    height: 80px;
+    outline: 3px solid #fff;
+    position: relative;
+    cursor: pointer;
+
+    &:before {
+      content: '';
+      display: block;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.65);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease-in-out;
+      z-index: 9;
+    }
+
+    .upload-btn-wrapper {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      overflow: hidden;
+      display: none;
+      z-index: 10;
+      width: 100%;
+      height: 100%;
+    }
+
+    .btn {
+      border: 0;
+      color: #fff;
+      background-color: transparent;
+      width: 100%;
+      height: 100%;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .upload-btn-wrapper input[type='file'] {
+      font-size: 100px;
+      position: absolute;
+      left: 0;
+      top: 0;
+      opacity: 0;
+    }
+
+    &:hover {
+      &:before {
+        pointer-events: auto;
+        opacity: 1;
+      }
+      .upload-btn-wrapper {
+        display: inline-block;
+      }
+    }
+  }
+}
+.account-main-section {
+  .account-main__tab {
+    margin-top: -2.75rem;
+    width: 500px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    display: flex;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+
+    .nav-item {
+      .nav-link {
+        color: #fff;
+        font-weight: 500;
+        text-transform: uppercase;
+        background-color: transparent;
+        padding: 0 1.25rem 1.25rem 1.25rem;
+        margin-right: 0.5rem;
+        position: relative;
+        outline: 0 !important;
+
+        &:before {
+          content: '';
+          display: block;
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          width: 0%;
+          height: 3px;
+          background-color: $secondary;
+        }
+
+        &.active {
+          color: $secondary;
+
+          &:before {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+  .tab-content {
+    .profile-form-container {
+      .profile-form {
+        .form__field {
+          margin: 0 0 1.875rem 0;
+          label:first-child {
+            span {
+              display: none;
+            }
+          }
+          .form__input {
+            border: 0;
+            background: transparent;
+            font-size: 1.0625rem;
+            padding: 0;
+            pointer-events: none;
+          }
+
+          .button--show-password {
+            right: 20px;
+            display: none;
+          }
+        }
+
+        &.profile-form--editable {
+          .form__field {
+            label:first-child {
+              margin-left: 1rem;
+              span {
+                display: inline-block;
+              }
+            }
+
+            .form__input {
+              pointer-events: auto;
+              border: 1px solid $border-color;
+              background-color: #fff;
+              font-size: 1rem;
+              padding: 1rem 1.25rem;
+            }
+
+            .button--show-password {
+              display: inline-block;
+            }
+          }
+        }
+      }
+    }
+    .table-responsive {
+      .table {
+        width: 680px;
+        vertical-align: middle;
+
+        thead {
+          border-bottom: 1px solid $border-color;
+
+          tr {
+            th {
+              border: 0;
+              padding: 0.75rem;
+              text-transform: uppercase;
+            }
+          }
+        }
+        tbody {
+          tr {
+            border-bottom: 1px solid $border-color;
+
+            th {
+              padding: 0.75rem;
+            }
+            td {
+              padding: 0.75rem;
+              font-weight: 500;
+              border: 0;
+
+              .btn {
+                padding: 0.75rem 1.75rem;
+                font-size: 0.9375rem;
+              }
+            }
+          }
+        }
+
+        &.address-table {
+          tbody {
+            tr {
+              td {
+                .address-table__btn--row-set-default {
+                  width: 171px;
+                  text-align: center;
+                }
+
+                .address-table__btn--row-remove {
+                  font-size: 1.25rem;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+    .orders-tab {
+      .nav-link {
+        border: 0;
+        font-weight: 600;
+        text-transform: capitalize;
+        padding: 0 0 1rem 0;
+        margin-right: 1rem;
+        position: relative;
+
+        &:before {
+          content: '';
+          display: block;
+          position: absolute;
+          bottom: 0;
+          left: 0;
+          width: 0%;
+          height: 3px;
+          background-color: $primary;
+        }
+
+        &.active {
+          color: $primary;
+
+          &:before {
+            width: 100%;
+          }
+        }
+      }
+    }
+    .saved-card-container {
+      .card-list {
+        .card-list__item {
+          margin: 0 0 1.5rem 0;
+
+          .card-item {
+            padding: 1.5rem;
+            background: linear-gradient(to right, rgba(73, 155, 234, 1) 0%, rgba(32, 124, 229, 1) 100%);
+            cursor: pointer;
+            position: relative;
+
+            h6 {
+              margin-bottom: 0;
+            }
+
+            &:before {
+              content: '';
+              display: block;
+              position: absolute;
+              top: 0;
+              left: 0;
+              width: 100%;
+              height: 100%;
+              background-image: url(../images/gmap.webp);
+              @include backgroundImgSetting(center, cover, no-repeat);
+            }
+          }
+
+          &.active {
+            .card-item {
+              outline: 3px solid $color-primaryDark;
+            }
+          }
+
+          &:last-child {
+            margin: 0;
+          }
+
+          &:nth-child(2) {
+            .card-item {
+              background: linear-gradient(to right, rgba(147, 206, 222, 1) 0%, rgba(117, 189, 209, 1) 41%, rgba(73, 165, 191, 1) 100%);
+            }
+          }
+          &:nth-child(3) {
+            .card-item {
+              background: linear-gradient(to right, rgba(164, 179, 87, 1) 0%, rgba(117, 137, 12, 1) 100%);
+            }
+          }
+          &:nth-child(4) {
+            .card-item {
+              background: linear-gradient(to right, rgba(212, 164, 108, 1) 0%, rgba(255, 146, 10, 1) 100%);
+            }
+          }
+          &:nth-child(5) {
+            .card-item {
+              background: linear-gradient(to right, rgba(147, 206, 222, 1) 0%, rgba(117, 189, 209, 1) 41%, rgba(73, 165, 191, 1) 100%);
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+.modal--remove-address {
+  .btn {
+    padding: 0.75rem 1.75rem;
+  }
+}
+@include media-breakpoint-up(md) {
+  .account-overview {
+    .account-overview__profile-img {
+      width: 94px;
+      height: 94px;
+    }
+  }
+  .account-main-section {
+    .tab-content {
+      .table-responsive {
+        .table {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+@include media-breakpoint-up(lg) {
+  .account-overview {
+    .account-overview__profile-img {
+      width: 110px;
+      height: 110px;
+    }
+  }
+  .account-main-section {
+    .account-main__tab {
+      width: 100%;
+      overflow: hidden;
+    }
+  }
+}
+@include media-breakpoint-up(xl) {
+  .account-overview {
+    .account-overview__profile-img {
+      width: 140px;
+      height: 140px;
+    }
+  }
+}

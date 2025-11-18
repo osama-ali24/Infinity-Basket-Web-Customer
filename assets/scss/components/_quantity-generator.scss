@@ -1,0 +1,33 @@
+.quantity-generating-input-container {
+  border-radius: 30px;
+  border: 1px solid $border-color;
+  display: inline-block;
+  padding: 0.125rem;
+  .qty {
+    width: 40px;
+    height: 25px;
+    text-align: center;
+    background: transparent;
+    border: none;
+    pointer-events: none;
+    font-weight: 600;
+  }
+  input.qtyplus {
+    width: 48px;
+    height: 48px;
+    background-color: $secondary;
+    color: $dark;
+    border: 0;
+    border-radius: 50%;
+    font-size: 1.35rem;
+  }
+  input.qtyminus {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background-color: $light;
+    color: $dark;
+    border: 0;
+    font-size: 1.35rem;
+  }
+}

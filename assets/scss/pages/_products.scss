@@ -1,0 +1,292 @@
+.products-grid-section {
+  .products-grid__top {
+    margin-bottom: 2.5rem;
+    padding-bottom: 1rem;
+
+    .form-select {
+      max-width: 200px;
+    }
+
+    .selected-store {
+      .selected-store__thumbnail {
+        display: block;
+        max-width: 64px;
+        outline: 2px solid $primary;
+      }
+    }
+  }
+  .filters-wrapper {
+    display: none;
+
+    .products-grid__filter {
+      .filter-item {
+        padding: 1.875rem;
+        margin: 0 0 2.5rem 0;
+        .filter-item__heading {
+          margin: 0 0 2.5rem 0;
+          position: relative;
+          display: inline-block;
+          font-size: 1.3rem;
+
+          &:after {
+            content: "";
+            display: block;
+            position: absolute;
+            bottom: -16px;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background: $secondary;
+          }
+        }
+        .form-check {
+          margin: 0 0 0.75rem 0;
+          label {
+            font-weight: 600;
+          }
+        }
+        &.filter-item--price-range {
+          max-width: 300px;
+        }
+      }
+      .ui-slider-horizontal {
+        width: 100%;
+      }
+      .ui-slider {
+        .ui-slider-handle {
+          border-radius: 50%;
+          top: -8px;
+        }
+      }
+      .ui-state-default {
+        background: #333;
+        border: none;
+        -webkit-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+      }
+      .ui-widget-content {
+        border: 0;
+        background: $dark;
+        height: 3px;
+
+        .ui-state-default {
+          background: $primary;
+          border: none;
+          -webkit-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+          box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+      }
+      .ui-widget-header {
+        background: $dark;
+        .ui-state-default {
+          background: $primary;
+          border: none;
+          -webkit-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+          box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+        background: $primary;
+      }
+      .ui-button {
+        background: $primary;
+        border: none;
+        -webkit-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+      }
+      .ui-button.ui-state-disabled {
+        &:hover {
+          background: $primary;
+          border: none;
+          -webkit-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+          box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+        &:active {
+          background: $primary;
+          border: none;
+          -webkit-box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+          box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+      }
+      .price-range-field {
+        width: 40%;
+        display: inline-block;
+        font-size: 1.0625rem;
+        font-weight: 600;
+        color: $dark;
+      }
+
+      .set {
+        position: relative;
+        width: 100%;
+        height: auto;
+
+        a {
+          font-size: 0.875rem;
+          display: block;
+          padding: 0.75rem 0;
+          text-decoration: none;
+          color: $dark;
+          border-bottom: 1px solid $border-color;
+          -webkit-transition: all 0.2s linear;
+          -o-transition: all 0.2s linear;
+          transition: all 0.2s linear;
+
+          i {
+            float: right;
+            margin-top: 2px;
+          }
+
+          &.active {
+            color: $primary;
+          }
+        }
+        .content {
+          padding: 1rem 0;
+          display: none;
+
+          .category-list {
+            li {
+              font-size: 0.875rem;
+              cursor: pointer;
+              color: $dark;
+              position: relative;
+              margin: 0 0 0.25rem 0;
+
+              &:hover {
+                color: $primary;
+              }
+
+              &:before {
+                content: "-";
+              }
+
+              &.active {
+                color: $primary;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  .products-grid__main {
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-gap: 1.875rem 0.75rem;
+    }
+    .pagination {
+      .page-item {
+        margin: 0 0.125rem;
+        .page-link {
+          border: 1px solid $border-color;
+          width: 36px;
+          height: 36px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 50%;
+          color: $dark;
+          box-shadow: none;
+
+          &:hover {
+            background: $light;
+          }
+        }
+        &.active {
+          .page-link {
+            background: $secondary;
+            color: $dark;
+          }
+        }
+      }
+    }
+  }
+  .products-grid__btn--filter-toggler {
+    position: fixed;
+    top: 93%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+  }
+}
+
+@include media-breakpoint-up(sm) {
+  .products-grid-section {
+    .products-grid__main {
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@include media-breakpoint-up(md) {
+  .products-grid-section {
+    .products-grid__top {
+      margin-bottom: 3.25rem;
+    }
+    .products-grid__main {
+      .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        grid-gap: 2rem 1.25rem;
+      }
+    }
+  }
+}
+@media (min-width: 992px) {
+  .products-grid-section {
+    .products-grid__main {
+      .products-grid {
+        grid-gap: 2rem 1.5rem;
+      }
+    }
+  }
+}
+@include media-breakpoint-up(lg) {
+  .products-grid-section {
+    .products-grid__top {
+      margin-bottom: 4rem;
+    }
+    .products-grid__main {
+      .products-grid {
+        grid-gap: 2.25rem 1.5rem;
+      }
+    }
+  }
+}
+@include media-breakpoint-up(xl) {
+  .products-grid-section {
+    .products-grid__top {
+      margin-bottom: 5rem;
+    }
+    .filters-wrapper {
+      display: block;
+
+      .products-grid__filter {
+        padding-left: 1.875rem;
+
+        .filter-item {
+          &.filter-item--price-range {
+            max-width: 100%;
+          }
+        }
+      }
+    }
+    .products-grid__main {
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  }
+}
+@include media-breakpoint-up(xxl) {
+  .products-grid-section {
+    .products-grid__top {
+      margin-bottom: 2.5rem;
+    }
+    .products-grid__main {
+      .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+@import './theme/bs-overrides';
+
+// my scss files
+@import './abstract/variables';
+@import './abstract/mixins';
+@import './abstract/custom-utilities';
+
+@import './base/reset';
+@import './base/typography';
+
+@import './components/product';
+@import './components/pagetitle';
+@import './components/blog-item';
+@import './components/quantity-generator';
+@import './components/payment-form';
+@import './components/price-range-slider';
+@import './components/custom-checkbox';
+@import './components/store-block';
+
+@import './layouts/header';
+@import './layouts/footer';
+
+@import './pages/home';
+@import './pages/products';
+@import './pages/product-single';
+@import './pages/cart';
+@import './pages/checkout';
+@import './pages/wishlist';
+@import './pages/login';
+@import './pages/stores';
+@import './pages/my-account';
+@import './pages/contact-us';
+@import './pages/order-detail';
+// @import './pages/about-us';
+
+

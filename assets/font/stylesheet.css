@@ -1,0 +1,182 @@
+@font-face {
+    font-family: 'Futura Round Cond';
+    src: url('FuturaRoundCond-Medium.eot');
+    src: url('FuturaRoundCond-Medium.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRoundCond-Medium.woff2') format('woff2'),
+        url('FuturaRoundCond-Medium.woff') format('woff'),
+        url('FuturaRoundCond-Medium.ttf') format('truetype'),
+        url('FuturaRoundCond-Medium.svg#FuturaRoundCond-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round Cond Extra';
+    src: url('FuturaRoundCond-ExtraBold.eot');
+    src: url('FuturaRoundCond-ExtraBold.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRoundCond-ExtraBold.woff2') format('woff2'),
+        url('FuturaRoundCond-ExtraBold.woff') format('woff'),
+        url('FuturaRoundCond-ExtraBold.ttf') format('truetype'),
+        url('FuturaRoundCond-ExtraBold.svg#FuturaRoundCond-ExtraBold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round Cond';
+    src: url('FuturaRoundCond-Bold.eot');
+    src: url('FuturaRoundCond-Bold.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRoundCond-Bold.woff2') format('woff2'),
+        url('FuturaRoundCond-Bold.woff') format('woff'),
+        url('FuturaRoundCond-Bold.ttf') format('truetype'),
+        url('FuturaRoundCond-Bold.svg#FuturaRoundCond-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round';
+    src: url('FuturaRound-LightOblique.eot');
+    src: url('FuturaRound-LightOblique.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-LightOblique.woff2') format('woff2'),
+        url('FuturaRound-LightOblique.woff') format('woff'),
+        url('FuturaRound-LightOblique.ttf') format('truetype'),
+        url('FuturaRound-LightOblique.svg#FuturaRound-LightOblique') format('svg');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round';
+    src: url('FuturaRound-Bold.eot');
+    src: url('FuturaRound-Bold.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-Bold.woff2') format('woff2'),
+        url('FuturaRound-Bold.woff') format('woff'),
+        url('FuturaRound-Bold.ttf') format('truetype'),
+        url('FuturaRound-Bold.svg#FuturaRound-Bold') format('svg');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round Demi';
+    src: url('FuturaRound-DemiOblique.eot');
+    src: url('FuturaRound-DemiOblique.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-DemiOblique.woff2') format('woff2'),
+        url('FuturaRound-DemiOblique.woff') format('woff'),
+        url('FuturaRound-DemiOblique.ttf') format('truetype'),
+        url('FuturaRound-DemiOblique.svg#FuturaRound-DemiOblique') format('svg');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round';
+    src: url('FuturaRound-BoldOblique.eot');
+    src: url('FuturaRound-BoldOblique.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-BoldOblique.woff2') format('woff2'),
+        url('FuturaRound-BoldOblique.woff') format('woff'),
+        url('FuturaRound-BoldOblique.ttf') format('truetype'),
+        url('FuturaRound-BoldOblique.svg#FuturaRound-BoldOblique') format('svg');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round Cond';
+    src: url('FuturaRoundCond-Light.eot');
+    src: url('FuturaRoundCond-Light.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRoundCond-Light.woff2') format('woff2'),
+        url('FuturaRoundCond-Light.woff') format('woff'),
+        url('FuturaRoundCond-Light.ttf') format('truetype'),
+        url('FuturaRoundCond-Light.svg#FuturaRoundCond-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round Demi';
+    src: url('FuturaRound-Demi.eot');
+    src: url('FuturaRound-Demi.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-Demi.woff2') format('woff2'),
+        url('FuturaRound-Demi.woff') format('woff'),
+        url('FuturaRound-Demi.ttf') format('truetype'),
+        url('FuturaRound-Demi.svg#FuturaRound-Demi') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round';
+    src: url('FuturaRound-Light.eot');
+    src: url('FuturaRound-Light.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-Light.woff2') format('woff2'),
+        url('FuturaRound-Light.woff') format('woff'),
+        url('FuturaRound-Light.ttf') format('truetype'),
+        url('FuturaRound-Light.svg#FuturaRound-Light') format('svg');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round';
+    src: url('FuturaRound-BookOblique.eot');
+    src: url('FuturaRound-BookOblique.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-BookOblique.woff2') format('woff2'),
+        url('FuturaRound-BookOblique.woff') format('woff'),
+        url('FuturaRound-BookOblique.ttf') format('truetype'),
+        url('FuturaRound-BookOblique.svg#FuturaRound-BookOblique') format('svg');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round';
+    src: url('FuturaRound-Medium.eot');
+    src: url('FuturaRound-Medium.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-Medium.woff2') format('woff2'),
+        url('FuturaRound-Medium.woff') format('woff'),
+        url('FuturaRound-Medium.ttf') format('truetype'),
+        url('FuturaRound-Medium.svg#FuturaRound-Medium') format('svg');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round';
+    src: url('FuturaRound-MediumOblique.eot');
+    src: url('FuturaRound-MediumOblique.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-MediumOblique.woff2') format('woff2'),
+        url('FuturaRound-MediumOblique.woff') format('woff'),
+        url('FuturaRound-MediumOblique.ttf') format('truetype'),
+        url('FuturaRound-MediumOblique.svg#FuturaRound-MediumOblique') format('svg');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Futura Round';
+    src: url('FuturaRound-Book.eot');
+    src: url('FuturaRound-Book.eot?#iefix') format('embedded-opentype'),
+        url('FuturaRound-Book.woff2') format('woff2'),
+        url('FuturaRound-Book.woff') format('woff'),
+        url('FuturaRound-Book.ttf') format('truetype'),
+        url('FuturaRound-Book.svg#FuturaRound-Book') format('svg');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

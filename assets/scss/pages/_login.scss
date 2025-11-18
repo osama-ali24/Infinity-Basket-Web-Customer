@@ -1,0 +1,86 @@
+/* Login Page & Sign Up Page */
+.user-action-section {
+  position: relative;
+
+  .form {
+    .form__field {
+      .button--show-password {
+        top: 42px;
+      }
+    }
+  }
+  .container {
+    z-index: 10;
+    position: relative;
+  }
+  .forms-wrapper {
+    width: 200%;
+    transition: transform 0.6s ease-in-out;
+
+    .form-container {
+      transition: all 0.3s ease-in-out;
+
+      &.form-container--login {
+        width: 100%;
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      &.form-container--register {
+        width: 100%;
+        opacity: 0;
+        pointer-events: none;
+        height: 0;
+      }
+    }
+
+    &.forms-wrapper--slide-left {
+      transform: translateX(-50%);
+
+      .form-container--register {
+        opacity: 1;
+        pointer-events: auto;
+        height: auto;
+      }
+
+      .form-container--login {
+        width: 100%;
+        opacity: 0;
+        pointer-events: none;
+      }
+    }
+  }
+
+  &:before {
+    content: "";
+    display: block;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background-color: $primary;
+  }
+}
+
+.forget-password-form {
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    margin: 0;
+  }
+  
+  label {
+    &.error {
+      text-align: center;
+      display: block;
+    }
+  }
+}
+
+@include media-breakpoint-up(md) {
+}
+@include media-breakpoint-up(lg) {
+}

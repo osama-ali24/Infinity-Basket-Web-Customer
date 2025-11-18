@@ -1,0 +1,43 @@
+function getVals() {
+  // Get slider values
+  let parent = this.parentNode;
+  let slides = parent.getElementsByTagName("input");
+  let slide1 = parseFloat(slides[0].value);
+  let slide2 = parseFloat(slides[1].value);
+  // Neither slider will clip the other, so make sure we determine which is larger
+  if (slide1 > slide2) {
+    let tmp = slide2;
+    slide2 = slide1;
+    slide1 = tmp;
+  }
+
+  // getting min and max range value field
+  let minRangeEl = document.querySelector(".rangeValues--min");
+  let maxRangeEl = document.querySelector(".rangeValues--max");
+
+  // showing values as a string
+  minRangeEl.innerHTML = "" + slide1;
+  maxRangeEl.innerHTML = "" + slide2;
+
+  //setting value in data val attribute for working further
+  minRangeEl.setAttribute("data-val", slide1);
+  maxRangeEl.setAttribute("data-val", slide2);
+
+  // let displayElement = parent.getElementsByClassName("rangeValues")[0];
+  // displayElement.innerHTML = "$" + slide1 + " - $" + slide2;
+}
+
+window.onload = function () {
+  // Initialize Sliders
+  let sliderSections = document.getElementsByClassName("range-slider");
+  for (let x = 0; x < sliderSections.length; x++) {
+    let sliders = sliderSections[x].getElementsByTagName("input");
+    for (let y = 0; y < sliders.length; y++) {
+      if (sliders[y].type === "range") {
+        sliders[y].oninput = getVals;
+        // Manually trigger event first time to display values
+        sliders[y].oninput();
+      }
+    }
+  }
+};

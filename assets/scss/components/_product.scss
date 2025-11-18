@@ -1,0 +1,226 @@
+.product-card {
+  padding: 0.5rem;
+  position: relative;
+
+  .product-card__header {
+    overflow: hidden;
+
+    .product-card__thumbnail {
+      aspect-ratio: 1/1;
+
+      img {
+        object-fit: cover;
+        transition: transform 0.6s ease-in-out;
+      }
+    }
+  }
+
+  .product-card__body {
+    padding: 0.75rem 0;
+
+    .product-card__categories {
+      display: flex;
+      li {
+        a {
+          color: var(--bs-lightText);
+          font-size: 0.675rem;
+
+          &:hover {
+            color: $primary;
+            text-decoration: underline;
+          }
+
+          &:after {
+            content: ",";
+          }
+        }
+
+        &:last-child {
+          a {
+            &:after {
+              content: "";
+            }
+          }
+        }
+      }
+    }
+
+    .product-card__title {
+      font-size: 0.9375rem;
+      color: $dark;
+      font-weight: 700;
+      overflow: hidden;
+   display: -webkit-box;
+    -webkit-line-clamp: 1;
+   -webkit-box-orient: vertical;
+
+      &:hover {
+        color: $primary;
+      }
+    }
+
+    .product-card__price-container {
+      margin: -0.25rem 0 0 0;
+      .sale-price,
+      .regular-price {
+        color: #3db77e;
+        font-size: 0.875rem;
+      }
+    }
+
+    .product-card__review-container {
+      display: none;
+
+      i {
+        color: $secondary;
+      }
+    }
+
+    .product-card__cta-container {
+      .product-card__btn--add-to-cart {
+        padding: 1rem;
+        font-size: 0.9375rem;
+        border-radius: 6px;
+        display: none!important;
+      }
+      .product-card__btn {
+        color: $secondary;
+        background-color: #fff;
+        box-shadow: $box-shadow;
+        border: 0;
+        font-size: 1rem;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-left: 0.3125rem;
+        transition: background-color 0.3s ease-in-out, color 0.3s ease-in-out;
+
+        &:hover {
+          background-color: $secondary;
+          color: $dark;
+        }
+
+        &.product-card__btn--wishlist {
+          position: absolute;
+          top: 12px;
+          right: 12px;
+        }
+        &.product-card__btn--go-to-details {
+          display: none;
+        }
+      }
+    }
+  }
+
+  &:hover {
+    .product-card__header {
+      .product-card__thumbnail {
+        img {
+          transform: scale(1.15);
+        }
+      }
+    }
+  }
+}
+
+@include media-breakpoint-up(md) {
+ .product-card {
+  .product-card__body {
+    .product-card__title {
+      font-size: 1rem;
+    }
+    .product-card__categories {
+      li {
+        a {
+          font-size: 0.75rem;
+        }
+      }
+    }
+
+    .product-card__price-container {
+      .sale-price,
+      .regular-price {
+        font-size: 1rem;
+      }
+    }
+  }
+ }
+}
+@include media-breakpoint-up(lg) {
+ .product-card {
+  padding: 0.75rem;
+
+  .product-card__body {
+    padding: 1.35rem 0;
+
+    .product-card__title {
+      font-size: 1.15rem;
+    }
+
+    .product-card__cta-container {
+      margin-top: 0.75rem;
+      .product-card__btn--add-to-cart {
+        display: inline-block!important;
+      }
+      .product-card__btn {
+        color: $secondary;
+        border: 1px solid $secondary;
+        font-size: 1.25rem;
+        width: 50px;
+        height: 50px;
+        border-radius: 6px;
+        &.product-card__btn--wishlist {
+          display: flex;
+          position: relative;
+          top: auto;
+          right: auto;
+          background-color: transparent;
+          box-shadow: none;
+
+          &:hover {
+            background-color: $secondary;
+          }
+        }
+
+        &.product-card__btn--go-to-details {
+          display: flex;
+        }
+      }
+    }
+    .product-card__price-container{
+      margin: 0;
+    }
+    .product-card__review-container {
+      display: block;
+    }
+  }
+ }
+}
+@include media-breakpoint-up(xxl) {
+ .product-card {
+  .product-card__body {
+    .product-card__title {
+      font-size: 1.35rem;
+    }
+
+    .product-card__categories {
+      li {
+        a {
+          font-size: 0.875rem;
+        }
+      }
+    }
+
+    .product-card__price-container {
+      .sale-price {
+        font-size: 1.15rem;
+      }
+    }
+  }
+ }
+}
+
+

@@ -1,0 +1,30 @@
+.store-block {
+  width: 200px;
+  display: block;
+  padding: 0.75rem;
+  white-space: nowrap;
+  border-radius: 4px;
+
+  .store-block__header {
+    max-width: 150px;
+    display: inline-block;
+  }
+  .store-block__body {
+    .store-block__title,
+    .store-block__address {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      -webkit-line-clamp: 1;
+    }
+  }
+
+  &.selected {
+    .store-block__header {
+        outline: 4px solid $secondary;
+    }
+  }
+  &:hover {
+    background-color: $light;
+  }
+}
